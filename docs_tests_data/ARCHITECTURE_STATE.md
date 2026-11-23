@@ -1,7 +1,7 @@
 # ARCHITECTURE_STATE
 
-- Generated: 2026-11-22T03:47:25+00:00
-- Commit: `dd3bd2ba857c3d3b32895f09186db573c8821816`
+- Generated: 2026-11-23T04:25:05+00:00
+- Commit: `c136f4637caa898e692c164fb6492a88900ba0c5`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
