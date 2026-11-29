@@ -1,7 +1,7 @@
 # BACKLOG
 
-- Generated: 2026-11-28T05:16:05+00:00
-- Commit: `b90773c1dc7c18e44a5d1ad975be92200116112a`
+- Generated: 2026-11-29T04:16:50+00:00
+- Commit: `285aaa2cbe6535cf10f6930cb588e62e5c4571e5`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
