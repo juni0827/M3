@@ -1,14 +1,14 @@
 # STATUS
 
-- Generated: 2026-11-30T04:49:34+00:00
-- Commit: `26bac2df1c16c5b96c01d84c6e8e6e448c3bbd58`
+- Generated: 2026-12-01T12:41:02+00:00
+- Commit: `c695ca0c7dc9249799976c428b83a55c70637310`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
 ## As-of
 
-- As-of: `2026-11-30T04:49:34+00:00`
-- Commit SHA: `26bac2df1c16c5b96c01d84c6e8e6e448c3bbd58`
+- As-of: `2026-12-01T12:41:02+00:00`
+- Commit SHA: `c695ca0c7dc9249799976c428b83a55c70637310`
 
 ## Key metrics summary
 
@@ -20,8 +20,8 @@ UNKNOWN
 
 ## Diff Snapshot
 
-- Base SHA: `285aaa2cbe6535cf10f6930cb588e62e5c4571e5`
-- Head SHA: `26bac2df1c16c5b96c01d84c6e8e6e448c3bbd58`
+- Base SHA: `26bac2df1c16c5b96c01d84c6e8e6e448c3bbd58`
+- Head SHA: `c695ca0c7dc9249799976c428b83a55c70637310`
 - Changed files: `9`
 
 ## Success/failure conditions
