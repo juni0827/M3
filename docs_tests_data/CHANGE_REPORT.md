@@ -1,14 +1,14 @@
 # CHANGE_REPORT
 
-- Generated: 2026-12-04T11:51:28+00:00
-- Commit: `5d4844d8a89b830fa438651bcfbe1bca733bc783`
+- Generated: 2026-12-05T04:56:48+00:00
+- Commit: `d3b0f20a6540a6c8cf9a446e0a9d451d913f1ce0`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
 ## Diff Context
 
-- Base SHA: `c1c52ff3e41fe6c70f7fbc61eba459d676cac2ad`
-- Head SHA: `5d4844d8a89b830fa438651bcfbe1bca733bc783`
+- Base SHA: `5d4844d8a89b830fa438651bcfbe1bca733bc783`
+- Head SHA: `d3b0f20a6540a6c8cf9a446e0a9d451d913f1ce0`
 - Changed files: `9`
 
 ## Changed Files
