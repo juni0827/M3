@@ -1,19 +1,35 @@
 {
-  "base_sha": "56ac5ce0a551faf123b5ec50ac3b8793960b63eb",
+  "base_sha": "506a3475c4bd4470fd4612e2e18a4bc7ed8e2d69",
   "changes": [
+    {
+      "added": 38,
+      "churn": 76,
+      "deleted": 38,
+      "path": "docs_tests_data/VISUAL_MAP.svg",
+      "status": "M",
+      "status_raw": "M"
+    },
+    {
+      "added": 23,
+      "churn": 46,
+      "deleted": 23,
+      "path": "docs_tests_data/CHANGESET.json",
+      "status": "M",
+      "status_raw": "M"
+    },
+    {
+      "added": 7,
+      "churn": 14,
+      "deleted": 7,
+      "path": "docs_tests_data/CHANGE_REPORT.md",
+      "status": "M",
+      "status_raw": "M"
+    },
     {
       "added": 6,
       "churn": 12,
       "deleted": 6,
       "path": "docs_tests_data/STATUS.md",
-      "status": "M",
-      "status_raw": "M"
-    },
-    {
-      "added": 4,
-      "churn": 8,
-      "deleted": 4,
-      "path": "docs_tests_data/CHANGE_REPORT.md",
       "status": "M",
       "status_raw": "M"
     },
@@ -30,14 +46,6 @@
       "churn": 4,
       "deleted": 2,
       "path": "docs_tests_data/BACKLOG.md",
-      "status": "M",
-      "status_raw": "M"
-    },
-    {
-      "added": 2,
-      "churn": 4,
-      "deleted": 2,
-      "path": "docs_tests_data/CHANGESET.json",
       "status": "M",
       "status_raw": "M"
     },
@@ -64,15 +72,7 @@
       "path": "docs_tests_data/VISUAL_MAP.md",
       "status": "M",
       "status_raw": "M"
-    },
-    {
-      "added": 2,
-      "churn": 4,
-      "deleted": 2,
-      "path": "docs_tests_data/VISUAL_MAP.svg",
-      "status": "M",
-      "status_raw": "M"
     }
   ],
-  "head_sha": "506a3475c4bd4470fd4612e2e18a4bc7ed8e2d69"
+  "head_sha": "a3b08f098d2c748e432859d69ced49347a2fd1ca"
 }
