@@ -1,7 +1,7 @@
 # VISUAL_MAP
 
-- Generated: 2026-12-10T11:49:36+00:00
-- Commit: `a3b08f098d2c748e432859d69ced49347a2fd1ca`
+- Generated: 2026-12-11T12:33:29+00:00
+- Commit: `d852e394de710e9530124cc8d709419beb7f1c58`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 

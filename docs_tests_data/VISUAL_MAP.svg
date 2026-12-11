@@ -13,8 +13,8 @@
 <g font-family="Inter, Arial, sans-serif">
 <rect x="24" y="24" width="1412" height="72" rx="16" fill="#111827" fill-opacity="0.94" stroke="#334155" stroke-width="1" filter="url(#cardShadow)"/>
 <text x="48" y="66" fill="#f1f5f9" font-size="30" font-weight="700">M3 Architecture Visual Dashboard</text>
-<text x="48" y="95" fill="#94a3b8" font-size="14">Generated: 2026-12-10T11:49:36+00:00  |  Commit: a3b08f098d2c  |  Branch: main</text>
-<text x="48" y="113" fill="#94a3b8" font-size="12">Base: 506a3475c4bd4470fd4612e2e18a4bc7ed8e2d69  |  Head: a3b08f098d2c748e432859d69ced49347a2fd1ca</text>
+<text x="48" y="95" fill="#94a3b8" font-size="14">Generated: 2026-12-11T12:33:29+00:00  |  Commit: d852e394de71  |  Branch: main</text>
+<text x="48" y="113" fill="#94a3b8" font-size="12">Base: a3b08f098d2c748e432859d69ced49347a2fd1ca  |  Head: d852e394de710e9530124cc8d709419beb7f1c58</text>
 <rect x="24" y="122" width="456" height="180" rx="14" fill="#17223a" fill-opacity="0.94" stroke="#334155" filter="url(#cardShadow)"/>
 <text x="44" y="148" fill="#cbd5e1" font-size="16" font-weight="600">Module graph</text>
 <text x="44" y="170" fill="#9ca3af" font-size="12">0 dependencies visualized</text>
