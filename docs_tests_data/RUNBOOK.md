@@ -1,7 +1,7 @@
 # RUNBOOK
 
-- Generated: 2026-12-21T02:54:25+00:00
-- Commit: `83c26152105bb632a6d5fb07e30d8b240d32a5c8`
+- Generated: 2026-12-22T04:39:00+00:00
+- Commit: `ea1484c141d86d23aafd5d98e02c1bb14f8fe791`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
