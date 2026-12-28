@@ -1,26 +1,26 @@
 # CHANGE_REPORT
 
-- Generated: 2026-12-27T03:07:45+00:00
-- Commit: `3cdf069151d739f86442d308ef7edb330b99fb39`
+- Generated: 2026-12-28T03:41:01+00:00
+- Commit: `06fa210178cde01150c8667e324e58a399a3beec`
 - Branch: `main`
 - Repro seed/config: deterministic (no randomness used in generator)
 
 ## Diff Context
 
-- Base SHA: `8201ac434ee0668072985c3e1f1aed11dcae5fda`
-- Head SHA: `3cdf069151d739f86442d308ef7edb330b99fb39`
+- Base SHA: `3cdf069151d739f86442d308ef7edb330b99fb39`
+- Head SHA: `06fa210178cde01150c8667e324e58a399a3beec`
 - Changed files: `9`
 
 ## Changed Files
 
 | Status | File | + | - | Churn |
 |---|---|---:|---:|---:|
+| `M` | `docs_tests_data/VISUAL_MAP.svg` | 38 | 38 | 76 |
+| `M` | `docs_tests_data/CHANGESET.json` | 23 | 23 | 46 |
+| `M` | `docs_tests_data/CHANGE_REPORT.md` | 7 | 7 | 14 |
 | `M` | `docs_tests_data/STATUS.md` | 6 | 6 | 12 |
-| `M` | `docs_tests_data/CHANGE_REPORT.md` | 4 | 4 | 8 |
 | `M` | `docs_tests_data/ARCHITECTURE_STATE.md` | 2 | 2 | 4 |
 | `M` | `docs_tests_data/BACKLOG.md` | 2 | 2 | 4 |
-| `M` | `docs_tests_data/CHANGESET.json` | 2 | 2 | 4 |
 | `M` | `docs_tests_data/CLASS_CATALOG.md` | 2 | 2 | 4 |
 | `M` | `docs_tests_data/RUNBOOK.md` | 2 | 2 | 4 |
 | `M` | `docs_tests_data/VISUAL_MAP.md` | 2 | 2 | 4 |
-| `M` | `docs_tests_data/VISUAL_MAP.svg` | 2 | 2 | 4 |
